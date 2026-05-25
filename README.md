@@ -15,3 +15,5 @@
    cd frontend
    npm install
    npm start
+
+   Then its all done
